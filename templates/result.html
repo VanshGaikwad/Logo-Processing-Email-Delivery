@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Processing Results
+    </title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: #0f172a;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 40px;
+        }
+
+        .container {
+
+            max-width: 1200px;
+
+            margin: auto;
+        }
+
+        .images {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            flex-wrap: wrap;
+
+            margin-top: 30px;
+        }
+
+        .card {
+
+            background: #111827;
+
+            padding: 20px;
+
+            border-radius: 15px;
+
+            width: 300px;
+        }
+
+        img {
+
+            width: 100%;
+
+            border-radius: 10px;
+
+            background: white;
+
+            padding: 10px;
+        }
+
+        .back-btn {
+
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 12px 20px;
+
+            background: #2563eb;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Processing Complete ✅
+        </h1>
+
+        <p>
+            Email Sent Successfully ✅
+        </p>
+
+        <div class="images">
+
+            <div class="card">
+
+                <h3>
+                    Grayscale
+                </h3>
+
+                <img
+                    src="/outputs/{{ grayscale }}"
+                >
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Border Detection
+                </h3>
+
+                <img
+                    src="/outputs/{{ border }}"
+                >
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Silhouette
+                </h3>
+
+                <img
+                    src="/outputs/{{ silhouette }}"
+                >
+
+            </div>
+
+        </div>
+
+        <a
+            href="/"
+            class="back-btn"
+        >
+            Process Another Image
+        </a>
+
+    </div>
+
+</body>
+
+</html>

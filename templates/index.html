@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        AI Logo Processing System
+    </title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: #0f172a;
+
+            color: white;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            min-height: 100vh;
+        }
+
+        .container {
+
+            background: #111827;
+
+            width: 500px;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            text-align: center;
+        }
+
+        h1 {
+
+            margin-bottom: 20px;
+        }
+
+        p {
+
+            margin-bottom: 20px;
+
+            color: #cbd5e1;
+        }
+
+        .upload-box {
+
+            border: 2px dashed #374151;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+        }
+
+        button {
+
+            width: 100%;
+
+            padding: 15px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: #2563eb;
+
+            color: white;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+
+            background: #1d4ed8;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            AI Logo Processor
+        </h1>
+
+        <p>
+            Upload any image to generate:
+            silhouette, border detection, and grayscale outputs.
+        </p>
+
+        <form
+            action="/process"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <div class="upload-box">
+
+                <input
+                    type="file"
+                    name="image"
+                    required
+                >
+
+            </div>
+
+            <button type="submit">
+
+                Process Image
+
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
