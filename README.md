@@ -62,8 +62,12 @@ logo-processing-assignment/
 └── static/
 ```
 
----
 
+# System Architecture
+
+![LOGO-PROCESSING System Architecture](System-Architecture/image.png)
+
+---
 # Setup Instructions
 
 ## 1. Clone Repository
